@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "student-console",
-    "slug": "student-console",
+    "name": "CUI PORTAL",
+    "slug": "cui-portal",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,6 +10,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.shahryarcodes16.cuiportal",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
